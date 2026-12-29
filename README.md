@@ -2,4 +2,8 @@
 
 # test
 
-Created in [T3 Code](https://t3.codes).
+A playground repository created in [T3 Code](https://t3.codes).
+
+## Contents
+
+- `assets/icon.svg` — project icon
